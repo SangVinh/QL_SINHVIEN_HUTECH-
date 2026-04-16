@@ -1,0 +1,40 @@
+﻿@{
+    ViewData["Title"] = "Đăng ký thành viên";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4>ĐĂNG KÝ NGƯỜI DÙNG MỚI</h4>
+                </div>
+                <div class="card-body p-4">
+                    <form asp-action="Register" method="post">
+                        <div class="mb-3">
+                            <label class="form-label">Họ và tên</label>
+                            <input name="fullname" class="form-control" placeholder="Nhập tên Sáng hoặc Lợi..." required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Tên đăng nhập</label>
+                            <input name="username" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mật khẩu</label>
+                            <input name="password" type="password" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Quyền hạn</label>
+                            <select name="roleId" class="form-select">
+                                <option value="2">Giáo Vụ</option>
+                                <option value="3">Giảng Viên</option>
+                                <option value="4">Sinh Viên</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-success w-100">Xác nhận nạp vào SQL</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
